@@ -4,19 +4,20 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cd9d2a05-ed47-47f6-b308-bb7678eadda1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/DME_python.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AlleePopulationClass.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_5.py" afterDir="false" />
+    <list default="true" id="cd9d2a05-ed47-47f6-b308-bb7678eadda1" name="Changes" comment="Initial DME implementation">
+      <change afterPath="$PROJECT_DIR$/experiment_A1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experiment_A2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experiment_B1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experiment_B2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experiment_B3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/experiment_C1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AlleePopulationClass.py" beforeDir="false" afterPath="$PROJECT_DIR$/AlleePopulationClass.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/experiment_1.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/experiment_2.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/experiment_3.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/experiment_4.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/experiment_5.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,7 +25,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="13" />
+    <option name="cachedIndexableFilesCount" value="23" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -37,9 +38,80 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;fslegers&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/fslegers/DME_python.git&quot;,
+    &quot;accountId&quot;: &quot;3f95822b-0237-47ba-a5e3-ae93184ef636&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.163930905974401" />
+      <entry key="MS500" value="1.9915160024125442" />
+      <entry key="S2" value="4.936249429762036" />
+      <entry key="S5" value="8.634816906547965" />
+      <entry key="S10" value="11.446547794984973" />
+      <entry key="S30" value="16.345922246351964" />
+      <entry key="S60" value="21.566556382358595" />
+      <entry key="M2" value="31.383409559709598" />
+      <entry key="M5" value="55.09381337997894" />
+      <entry key="M10" value="74.55782147445426" />
+      <entry key="M15" value="83.84299894354284" />
+      <entry key="M30" value="95.13951263399707" />
+      <entry key="H1" value="101.70985371527567" />
+      <entry key="H2" value="105.4714936359169" />
+      <entry key="H4" value="111.4662405684241" />
+      <entry key="D1" value="247.22291452383976" />
+      <entry key="W1" value="465.2335011164356" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="1.754E-321" />
+      <entry key="M2" value="4.172219163530188E-161" />
+      <entry key="M5" value="7.04931382924599E-65" />
+      <entry key="M10" value="8.396019193201089E-33" />
+      <entry key="M15" value="4.1309406359133505E-22" />
+      <entry key="M30" value="2.0328656881150324E-11" />
+      <entry key="H1" value="4.635465680626478E-6" />
+      <entry key="H2" value="0.002897600341997833" />
+      <entry key="H4" value="0.10782043910523366" />
+      <entry key="D1" value="3.1889666939679313" />
+      <entry key="W1" value="6.859648193265596" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0469240556091124" />
+      <entry key="MS500" value="1.95563969020221" />
+      <entry key="S2" value="4.917039341221004" />
+      <entry key="S5" value="8.6211980588667" />
+      <entry key="S10" value="11.43737131330679" />
+      <entry key="S30" value="16.34096086170324" />
+      <entry key="S60" value="21.56284208631744" />
+      <entry key="M2" value="31.37995265762133" />
+      <entry key="M5" value="55.08845076063628" />
+      <entry key="M10" value="74.55237411909789" />
+      <entry key="M15" value="83.83827137661156" />
+      <entry key="M30" value="95.13638817179795" />
+      <entry key="H1" value="101.70804898478197" />
+      <entry key="H2" value="105.47334955978741" />
+      <entry key="H4" value="111.57320072291552" />
+      <entry key="D1" value="250.41081928716238" />
+      <entry key="W1" value="472.0927956710589" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6,
@@ -50,49 +122,68 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.AlleePopulationClass.executor": "Run",
-    "Python.DME_class.executor": "Run",
-    "Python.experiment_1.executor": "Run",
-    "Python.experiment_2.executor": "Run",
-    "Python.experiment_3.executor": "Run",
-    "Python.experiment_4.executor": "Run",
-    "Python.experiment_5.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "ai.playground.ignore.import.keys.banner.in.settings": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "C:/Users/5605407/OneDrive - Universiteit Utrecht/Documents/PhD/Chapter 5 (DME)/DME_python",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.AlleePopulationClass.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.DME_class.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_4.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_5.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_6.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_A.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_A1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_A2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_B.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_B1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_B2.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_B3.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_C.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_C1.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_D.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_E.executor&quot;: &quot;Run&quot;,
+    &quot;Python.experiment_F.executor&quot;: &quot;Debug&quot;,
+    &quot;Python.simulator.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/5605407/OneDrive - Universiteit Utrecht/Documents/PhD/Chapter 5 (DME)/DME_python/.venv&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecapSpentCounter">
     <option name="endsOfQuotaMs" value="1789563623507" />
-    <option name="spentUsd" value="0.1759035" />
+    <option name="spentUsd" value="0.21743268" />
   </component>
   <component name="RecapUselessUpdatesCounter">
-    <option name="suspendCountdown" value="4" />
+    <option name="suspendCountdown" value="0" />
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\5605407\OneDrive - Universiteit Utrecht\Documents\PhD\Chapter 5 (DME)\DME_python\.venv" />
       <recent name="C:\Users\5605407\OneDrive - Universiteit Utrecht\Documents\PhD\Chapter 5 (DME)\DME_python" />
     </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.33813.50" />
-        <option value="bundled-python-sdk-d4a74c56190c-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.33813.50" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-PY-262.10315.174" />
+        <option value="bundled-python-sdk-eff1e8def5f5-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10315.174" />
       </set>
     </attachedChunks>
   </component>
@@ -106,20 +197,89 @@
       <workItem from="1787138866613" duration="4098000" />
       <workItem from="1787213117802" duration="18252000" />
       <workItem from="1787235261787" duration="123000" />
-      <workItem from="1787296868257" duration="11790000" />
+      <workItem from="1787296868257" duration="12003000" />
+      <workItem from="1787313160309" duration="1168000" />
+      <workItem from="1787315546407" duration="1037000" />
+      <workItem from="1787556732929" duration="21000" />
+      <workItem from="1787746044649" duration="2939000" />
+      <workItem from="1787814443946" duration="11550000" />
+      <workItem from="1787838061069" duration="89000" />
+      <workItem from="1788266942794" duration="5121000" />
+      <workItem from="1788347936828" duration="29754000" />
+      <workItem from="1788534864827" duration="3391000" />
+      <workItem from="1788686560328" duration="2115000" />
+      <workItem from="1788716562482" duration="15016000" />
+      <workItem from="1788854552400" duration="5702000" />
+      <workItem from="1788957300886" duration="3454000" />
+      <workItem from="1789024573932" duration="36000" />
+      <workItem from="1789128299191" duration="1013000" />
+      <workItem from="1789459198474" duration="8186000" />
+      <workItem from="1789552652185" duration="19303000" />
+      <workItem from="1789738970531" duration="2999000" />
+      <workItem from="1789924120306" duration="37000" />
+      <workItem from="1789979195927" duration="3841000" />
+      <workItem from="1789998469212" duration="4698000" />
+      <workItem from="1790012171186" duration="975000" />
+      <workItem from="1790060697506" duration="3366000" />
+      <workItem from="1790070279159" duration="6861000" />
+      <workItem from="1790149269892" duration="10658000" />
+      <workItem from="1790165027591" duration="2109000" />
+      <workItem from="1790174691964" duration="23000" />
+      <workItem from="1790234919705" duration="18125000" />
+      <workItem from="1790588678173" duration="3824000" />
+      <workItem from="1790595003707" duration="5274000" />
+      <workItem from="1790606947144" duration="9755000" />
+      <workItem from="1790694393030" duration="997000" />
+      <workItem from="1790695422886" duration="5675000" />
+      <workItem from="1790927670714" duration="917000" />
+      <workItem from="1790932308991" duration="3583000" />
+      <workItem from="1790948573407" duration="875000" />
+      <workItem from="1791198173622" duration="9430000" />
+      <workItem from="1791211155149" duration="7261000" />
+      <workItem from="1791229071462" duration="5374000" />
+      <workItem from="1791278731195" duration="7162000" />
+      <workItem from="1791289430193" duration="20418000" />
+      <workItem from="1791377715671" duration="1540000" />
     </task>
+    <task id="LOCAL-00001" summary="Initial DME implementation">
+      <option name="closed" value="true" />
+      <created>1787312834683</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1787312834683</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial DME implementation" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial DME implementation" />
+  </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/DME_python$experiment_3.coverage" NAME="experiment_3 Coverage Results" MODIFIED="1787308064389" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$AlleePopulationClass.coverage" NAME="AlleePopulationClass Coverage Results" MODIFIED="1787299769649" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$experiment_5.coverage" NAME="experiment_5 Coverage Results" MODIFIED="1787309053063" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$DME_class.coverage" NAME="DME_class Coverage Results" MODIFIED="1787140511225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_6.coverage" NAME="experiment_6 Coverage Results" MODIFIED="1787316449717" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$AlleePopulationClass.coverage" NAME="AlleePopulationClass Coverage Results" MODIFIED="1791200140798" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_B.coverage" NAME="experiment_B Coverage Results" MODIFIED="1790611072511" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_F.coverage" NAME="experiment_F Coverage Results" MODIFIED="1789128324833" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_A1.coverage" NAME="experiment_A1 Coverage Results" MODIFIED="1791379442457" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_3.coverage" NAME="experiment_3 Coverage Results" MODIFIED="1790166698305" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_A2.coverage" NAME="experiment_A2 Coverage Results" MODIFIED="1790932811352" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_C1.coverage" NAME="experiment_C1 Coverage Results" MODIFIED="1790934769600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_4.coverage" NAME="experiment_4 Coverage Results" MODIFIED="1790600850457" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_C.coverage" NAME="experiment_C Coverage Results" MODIFIED="1790933014302" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_B1.coverage" NAME="experiment_B1 Coverage Results" MODIFIED="1790933664898" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$simulator.coverage" NAME="simulator Coverage Results" MODIFIED="1788716574345" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_5.coverage" NAME="experiment_5 Coverage Results" MODIFIED="1790601000808" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$experiment_1.coverage" NAME="experiment_1 Coverage Results" MODIFIED="1787308368104" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$experiment_2.coverage" NAME="experiment_2 Coverage Results" MODIFIED="1787308406054" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$experiment_4.coverage" NAME="experiment_4 Coverage Results" MODIFIED="1787308685434" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_D.coverage" NAME="experiment_D Coverage Results" MODIFIED="1790343981062" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_B2.coverage" NAME="experiment_B2 Coverage Results" MODIFIED="1790933073411" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$DME_class.coverage" NAME="DME_class Coverage Results" MODIFIED="1787140511225" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_A.coverage" NAME="experiment_A Coverage Results" MODIFIED="1790667330805" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_2.coverage" NAME="experiment_2 Coverage Results" MODIFIED="1788444593045" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_E.coverage" NAME="experiment_E Coverage Results" MODIFIED="1790345515164" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$experiment_B3.coverage" NAME="experiment_B3 Coverage Results" MODIFIED="1790668492050" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
   </component>
 </project>
