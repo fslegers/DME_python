@@ -23,11 +23,11 @@ o = AlleePopulationCP(old_params,
 
 # Run direct simulations and DME
 print("Starting stochastic simulations.....")
-o.runStochasticSimulations(dt = 0.001, t = 15)
+o.runStochasticSimulations(dt = 0.001, t = 10)
 
 print("Starting DME.....")
 o.runDME(nt = 1000,
-         t = 15,
+         t = 10,
          rcond=1e-06,
          null_rate=1e03)
 
