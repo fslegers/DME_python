@@ -8,7 +8,9 @@ import functools
 
 class AlleePopulation:
 
-    def __init__(self, old_params, new_params, sigma, time_points=[], xlo=-40, xhi=40, ngrid=20001):
+    def __init__(self,
+                 old_params,
+                 new_params, sigma, time_points=[], xlo=-40, xhi=40, ngrid=20001):
         # --- inputs --------------------------------------------------------------
         self.old_params = old_params      # dict: r, T, Kc, m, phi1, phi2, S
         self.new_params = new_params      # dict: same keys, perturbed values
@@ -341,7 +343,7 @@ class AlleePopulation:
             self._dme_rhs,
             (0.0, t),
             initial_forces,
-            method="LSODA",
+            method="RK45",
             t_eval=evaluation_times,
             rtol=rtol,
             atol=atol,

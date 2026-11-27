@@ -5,29 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cd9d2a05-ed47-47f6-b308-bb7678eadda1" name="Changes" comment="Initial DME implementation">
-      <change afterPath="$PROJECT_DIR$/AlleePopulationClassCP.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AlleePopulationClassCP2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/allee_plot_stationary.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_E.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_continuous_A2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/experiment_continuous_C2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model_II_A.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/plotting_update_components.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/simple_A.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/simple_B.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/simple_C.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/simple_plot_stationary.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/AlleePopulationClass.py" beforeDir="false" afterPath="$PROJECT_DIR$/AlleePopulationClass.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/AlleePopulationClassContinuousPerturbation.py" beforeDir="false" afterPath="$PROJECT_DIR$/SimplePopulationClassCP.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_A1.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_A1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_A2.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_A2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_B1.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_continuous_B1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_B2.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_B2.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_B3.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_B3.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_C1.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_D.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_continuous_A1.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_continuous_A1.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/experiment_continuous_C1.py" beforeDir="false" afterPath="$PROJECT_DIR$/experiment_continuous_C1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AlleePopulationClassCP2.py" beforeDir="false" afterPath="$PROJECT_DIR$/AlleePopulationClassCP2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/SimplePopulationClassCP.py" beforeDir="false" afterPath="$PROJECT_DIR$/SimplePopulationClassCP.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/model_II_A.py" beforeDir="false" afterPath="$PROJECT_DIR$/model_II_AB.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/simple_A.py" beforeDir="false" afterPath="$PROJECT_DIR$/model_I_A.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -66,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0011217757373019" />
-      <entry key="MS500" value="1.2570333714610606" />
-      <entry key="S2" value="1.805619902638764" />
-      <entry key="S5" value="3.1815970145765458" />
-      <entry key="S10" value="6.009420578234947" />
-      <entry key="S30" value="12.448746845235698" />
-      <entry key="S60" value="16.130558826559493" />
-      <entry key="M2" value="19.938032068351323" />
-      <entry key="M5" value="28.2094864726674" />
-      <entry key="M10" value="36.28940707576288" />
-      <entry key="M15" value="40.772537105998474" />
-      <entry key="M30" value="47.43150546240775" />
-      <entry key="H1" value="56.82146668132229" />
-      <entry key="H2" value="77.59427296331258" />
-      <entry key="H4" value="107.30043773619239" />
-      <entry key="D1" value="326.03222542901244" />
-      <entry key="W1" value="1346.5497411769843" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.00000002697332" />
+      <entry key="S10" value="1.000341066019669" />
+      <entry key="S30" value="1.3172603986784375" />
+      <entry key="S60" value="3.3037706012117347" />
+      <entry key="M2" value="7.779399549773726" />
+      <entry key="M5" value="14.945853456477248" />
+      <entry key="M10" value="19.507029221955626" />
+      <entry key="M15" value="21.581280774632027" />
+      <entry key="M30" value="25.368525259043206" />
+      <entry key="H1" value="36.18966784610785" />
+      <entry key="H2" value="62.44959014487215" />
+      <entry key="H4" value="103.86436186785915" />
+      <entry key="D1" value="344.7024905070458" />
+      <entry key="W1" value="1376.5443444574128" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.862066275729247E-180" />
-      <entry key="S2" value="1.3066496948349288E-45" />
-      <entry key="S5" value="1.2398340683306055E-18" />
-      <entry key="S10" value="1.4130827602728415E-9" />
-      <entry key="S30" value="0.0017308302145417197" />
-      <entry key="S60" value="0.06009963902704786" />
-      <entry key="M2" value="0.3811066394822848" />
-      <entry key="M5" value="1.2602057758906875" />
-      <entry key="M10" value="1.927764128335543" />
-      <entry key="M15" value="2.2294761323821426" />
-      <entry key="M30" value="2.587517977958826" />
-      <entry key="H1" value="2.8465221694746057" />
-      <entry key="H2" value="3.1409668962016273" />
-      <entry key="H4" value="3.4526061789434976" />
-      <entry key="D1" value="7.048330376374457" />
-      <entry key="W1" value="30.64761002635022" />
+      <entry key="MS500" value="1.8657527934828296E-129" />
+      <entry key="S2" value="7.975792348274166E-33" />
+      <entry key="S5" value="2.062958042341221E-13" />
+      <entry key="S10" value="6.34955746176522E-7" />
+      <entry key="S30" value="0.01360803091254877" />
+      <entry key="S60" value="0.1649185617894404" />
+      <entry key="M2" value="0.5742671460675373" />
+      <entry key="M5" value="1.214101493620571" />
+      <entry key="M10" value="1.5582773719047422" />
+      <entry key="M15" value="1.6942495068829193" />
+      <entry key="M30" value="1.8895851847207534" />
+      <entry key="H1" value="2.31117522144434" />
+      <entry key="H2" value="3.125414761678721" />
+      <entry key="H4" value="4.083441223927884" />
+      <entry key="D1" value="8.486474856159177" />
+      <entry key="W1" value="32.2878677536869" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.27548641603743645" />
-      <entry key="MS500" value="0.8729846209680626" />
-      <entry key="S2" value="1.5717785866420828" />
-      <entry key="S5" value="2.9862731248657854" />
-      <entry key="S10" value="5.834900776692609" />
-      <entry key="S30" value="12.340253430541662" />
-      <entry key="S60" value="16.120214078958846" />
-      <entry key="M2" value="20.272592215960117" />
-      <entry key="M5" value="29.438558773708028" />
-      <entry key="M10" value="38.19560341317342" />
-      <entry key="M15" value="42.98541815906342" />
-      <entry key="M30" value="50.00895744105868" />
-      <entry key="H1" value="59.66157680399521" />
-      <entry key="H2" value="80.7306734282799" />
-      <entry key="H4" value="110.74990523092647" />
-      <entry key="D1" value="333.0792257851109" />
-      <entry key="W1" value="1377.1965389275542" />
+      <entry key="MS100" value="5.488472715239205E-50" />
+      <entry key="MS500" value="1.4056924165767813E-10" />
+      <entry key="S2" value="0.0034432818668248834" />
+      <entry key="S5" value="0.10346396827291571" />
+      <entry key="S10" value="0.3219803020937436" />
+      <entry key="S30" value="1.0098990794033313" />
+      <entry key="S60" value="3.273701258351564" />
+      <entry key="M2" value="8.230069938426885" />
+      <entry key="M5" value="16.096278220747347" />
+      <entry key="M10" value="21.02951127128099" />
+      <entry key="M15" value="23.250551629954447" />
+      <entry key="M30" value="27.244643055543975" />
+      <entry key="H1" value="38.492656883562695" />
+      <entry key="H2" value="65.56913923904712" />
+      <entry key="H4" value="107.94355427954991" />
+      <entry key="D1" value="353.1872977455814" />
+      <entry key="W1" value="1408.8313445283673" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -132,63 +115,64 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.AlleePopulationClass.executor&quot;: &quot;Run&quot;,
-    &quot;Python.AlleePopulationClassContinuousPerturbation.executor&quot;: &quot;Run&quot;,
-    &quot;Python.DME_class.executor&quot;: &quot;Run&quot;,
-    &quot;Python.allee_plot_stationary.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_4.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_5.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_6.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_A.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_A1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_A2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_B.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_B1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_B2.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.experiment_B3.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_C.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_C1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_D.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_E.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_F.executor&quot;: &quot;Debug&quot;,
-    &quot;Python.experiment_continuous_A1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_continuous_A2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_continuous_B1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_continuous_C1.executor&quot;: &quot;Run&quot;,
-    &quot;Python.experiment_continuous_C2.executor&quot;: &quot;Run&quot;,
-    &quot;Python.model_II_A.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simple_A.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simple_B.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simple_plot_stationary.executor&quot;: &quot;Run&quot;,
-    &quot;Python.simulator.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;datagrid.heatmap.switchedByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/5605407/OneDrive - Universiteit Utrecht/Documents/PhD/Chapter 5 (DME)/DME_python&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.AlleePopulationClass.executor": "Run",
+    "Python.AlleePopulationClassContinuousPerturbation.executor": "Run",
+    "Python.DME_class.executor": "Run",
+    "Python.allee_plot_stationary.executor": "Run",
+    "Python.experiment_1.executor": "Run",
+    "Python.experiment_2.executor": "Run",
+    "Python.experiment_3.executor": "Run",
+    "Python.experiment_4.executor": "Run",
+    "Python.experiment_5.executor": "Run",
+    "Python.experiment_6.executor": "Run",
+    "Python.experiment_A.executor": "Run",
+    "Python.experiment_A1.executor": "Run",
+    "Python.experiment_A2.executor": "Run",
+    "Python.experiment_B.executor": "Run",
+    "Python.experiment_B1.executor": "Run",
+    "Python.experiment_B2.executor": "Debug",
+    "Python.experiment_B3.executor": "Run",
+    "Python.experiment_C.executor": "Run",
+    "Python.experiment_C1.executor": "Run",
+    "Python.experiment_D.executor": "Run",
+    "Python.experiment_E.executor": "Run",
+    "Python.experiment_F.executor": "Debug",
+    "Python.experiment_continuous_A1.executor": "Run",
+    "Python.experiment_continuous_A2.executor": "Run",
+    "Python.experiment_continuous_B1.executor": "Run",
+    "Python.experiment_continuous_C1.executor": "Run",
+    "Python.experiment_continuous_C2.executor": "Run",
+    "Python.model_II_A.executor": "Run",
+    "Python.model_I_A.executor": "Run",
+    "Python.simple_A.executor": "Run",
+    "Python.simple_B.executor": "Run",
+    "Python.simple_plot_stationary.executor": "Run",
+    "Python.simulator.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "datagrid.heatmap.switchedByDefault": "false",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/5605407/OneDrive - Universiteit Utrecht/Documents/PhD/Chapter 5 (DME)/DME_python",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecapSpentCounter">
     <option name="endsOfQuotaMs" value="1789563623507" />
     <option name="spentUsd" value="0.21743268" />
@@ -306,7 +290,11 @@
       <workItem from="1795683409335" duration="5018000" />
       <workItem from="1795692040129" duration="9952000" />
       <workItem from="1795767287684" duration="974000" />
-      <workItem from="1795769332702" duration="893000" />
+      <workItem from="1795769332702" duration="1019000" />
+      <workItem from="1795771046060" duration="438000" />
+      <workItem from="1795771679139" duration="93000" />
+      <workItem from="1795771819414" duration="36000" />
+      <workItem from="1795771901133" duration="3693000" />
     </task>
     <task id="LOCAL-00001" summary="Initial DME implementation">
       <option name="closed" value="true" />
@@ -537,7 +525,8 @@
     <SUITE FILE_PATH="coverage/DME_python$experiment_continuous_A1.coverage" NAME="experiment_continuous_A1 Coverage Results" MODIFIED="1795709123210" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$experiment_E.coverage" NAME="experiment_E Coverage Results" MODIFIED="1793201596374" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$experiment_2.coverage" NAME="experiment_2 Coverage Results" MODIFIED="1788444593045" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
-    <SUITE FILE_PATH="coverage/DME_python$model_II_A.coverage" NAME="model_II_A Coverage Results" MODIFIED="1795769403821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$model_I_A.coverage" NAME="model_I_A Coverage Results" MODIFIED="1795771924301" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/DME_python$model_II_A.coverage" NAME="model_II_A Coverage Results" MODIFIED="1795781845305" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$experiment_C1.coverage" NAME="experiment_C1 Coverage Results" MODIFIED="1790934769600" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$simple_plot_stationary.coverage" NAME="simple_plot_stationary Coverage Results" MODIFIED="1795525778284" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/DME_python$experiment_C.coverage" NAME="experiment_C Coverage Results" MODIFIED="1790933014302" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />

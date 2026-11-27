@@ -8,10 +8,12 @@ from matplotlib.lines import Line2D
 class AlleePopulationCP:
 
     def __init__(self, old_params, new_params, sigma=1,
-                 perturbation_rate_1=0,
-                 perturbation_rate_2=0,
-                 amplitude_1=1.0,
-                 amplitude_2=1.0,
+                 perturbation_rate_K=1,
+                 perturbation_rate_1=1,
+                 perturbation_rate_2=1,
+                 amplitude_K=0,
+                 amplitude_1=0,
+                 amplitude_2=0,
                  time_points=[],
                  xlo=-40,
                  xhi=40,
@@ -21,8 +23,10 @@ class AlleePopulationCP:
         self.old_params = old_params      # dict: r, T, Kc, m, phi1, phi2, S
         self.new_params = new_params      # dict: same keys, perturbed values
         self.sigma = sigma
+        self.perturbation_rate_K = perturbation_rate_K
         self.perturbation_rate_1 = perturbation_rate_1
         self.perturbation_rate_2 = perturbation_rate_2
+        self.amplitude_K = amplitude_K
         self.amplitude_1 = amplitude_1
         self.amplitude_2 = amplitude_2
 
@@ -52,6 +56,7 @@ class AlleePopulationCP:
     def params_at(self, abs_time):
         """new_params with the time-dependent Kc at absolute time abs_time."""
         p = self.new_params.copy()
+        p["K"] = self.new_params["K"] + self.amplitude_K * np.sin(self.perturbation_rate_K * abs_time)
         p["phi1"] = self.new_params["phi1"] + self.amplitude_1 * np.sin(self.perturbation_rate_1 * abs_time)
         p["phi2"] = self.new_params["phi2"] + self.amplitude_2 * np.sin(self.perturbation_rate_2 * abs_time)
         return p
@@ -309,6 +314,7 @@ class AlleePopulationCP:
         expectations = self.compute_expectations(effective_forces)
 
         target_params = self.new_params.copy()
+        target_params["K"] = self.new_params["K"] + self.amplitude_K * np.sin(self.perturbation_rate_K * abs_time)
         target_params["phi1"] = self.new_params["phi1"] + self.amplitude_1 * (np.sin((self.time + t) * self.perturbation_rate_1))
         target_params["phi2"] = self.new_params["phi2"] + self.amplitude_2 * (np.sin((self.time + t) * self.perturbation_rate_2))
 
@@ -845,7 +851,7 @@ class AlleePopulationCP:
                 result["covariance_update"]
             )
             result["unresolved_update_norm"] = np.linalg.norm(
-                result["null_update"]
+                 result["null_update"]
             )
             result["rhs_norm"] = np.linalg.norm(result["rhs"])
 

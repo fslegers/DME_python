@@ -318,7 +318,7 @@ class SimplePopulation:
             self._dme_rhs,
             (0.0, t),
             initial_forces,
-            method="LSODA",
+            method="RK45",
             t_eval=evaluation_times,
             rtol=rtol,
             atol=atol,
