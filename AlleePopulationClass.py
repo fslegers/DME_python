@@ -422,12 +422,13 @@ class AlleePopulation:
             n = n + mu * dt + self.sigma * np.sqrt(np.maximum(n, 0.0)) * dW
             np.maximum(n, 0.0, out=n)
 
-            obs_time = round(obs_time + dt, int(np.ceil(-np.log10(dt))))
+            #obs_time = round(obs_time + dt, int(np.ceil(-np.log10(dt))))
+            obs_time += dt
 
             if record:
                 self.stochastic_history.append({"time": obs_time, "expectations": self._empirical_moments(n), "stdevs": self._empirical_stdevs(n)})
 
-                if obs_time in self.time_points:
+                if round(obs_time, 3) in self.time_points:
                     self.full_stochastic_distributions.append(
                         {"time": obs_time, "populations": n}
                     )
@@ -477,6 +478,9 @@ class AlleePopulation:
 
         keys = list(keys)
         nrows = int(np.ceil(len(keys) / ncols))
+
+        plt.rcParams['font.size'] = 14
+
         fig, axes = plt.subplots(
             nrows, ncols, squeeze=False,
             figsize=(4 * ncols, 2.5 * nrows),
@@ -488,7 +492,7 @@ class AlleePopulation:
                 stoch_std = scale[key] * np.array([rec[key] for rec in stdevs])
 
                 ax.plot(
-                    t_stoch, stoch_mean, "-", lw=2.5,
+                    t_stoch, stoch_mean, "-", lw=4,
                     color="#66c2a5", label="stochastic mean",
                 )
                 ax.fill_between(
@@ -499,11 +503,12 @@ class AlleePopulation:
             if key in dme_df:
                 ax.plot(
                     dme_df["time"], scale[key] * dme_df[key], ":",
-                    lw=2, color="#4c4c4c", label="DME",
+                    lw=3, color="#4c4c4c", label="DME",
                 )
 
             ax.set(xlabel="time", ylabel=pretty.get(key, key))
             ax.set_xscale("log")
+            ax.tick_params(axis="both", labelsize=10)
 
         for ax in axes.flat[len(keys):]:
             ax.axis("off")
@@ -523,7 +528,7 @@ class AlleePopulation:
                 loc="lower center",
                 bbox_to_anchor=(0.5, 0.03),
                 ncol=len(labels),
-                frameon=False,
+                frameon=False
             )
 
         fig.tight_layout(rect=(0, 0.08, 1, 1))
@@ -598,28 +603,30 @@ class AlleePopulation:
         dme_df, _ = self.to_dataframes()
         colors = plt.get_cmap("Set2").colors[:4]
         labels = [
-            r"$a_1$ (n)", r"$a_2$ ($n^2/2$)",
-            r"$a_3$ ($n^3/3$)", r"$a_4$ ($\log n$)",
+            r"$\alpha_1$", r"$\alpha_2$",
+            r"$\alpha_3$", r"$\alpha_4$",
         ]
 
+        plt.rcParams['font.size'] = 14
         fig, axes = plt.subplots(2, 2, figsize=(8, 5))
 
         for i, ax in enumerate(axes.flat):
             ax.plot(
                 dme_df["time"], dme_df[f"eff_a{i + 1}"],
-                "-", color=colors[i], lw=2,
+                "-", color=colors[i], lw=3,
             )
             ax.plot(
                 dme_df["time"], dme_df[f"target_a{i + 1}"],
-                ":", color=colors[i], lw=2,
+                ":", color=colors[i], lw=3,
             )
             ax.set(xlabel="time", ylabel=labels[i])
             ax.set_xscale("log")
+            ax.tick_params(axis="both", labelsize=10)
 
         # Black proxy lines show line style, independent of each force's color.
         legend_handles = [
-            Line2D([0], [0], color="black", lw=2, linestyle="-", label="effective"),
-            Line2D([0], [0], color="black", lw=2, linestyle=":", label="target"),
+            Line2D([0], [0], color="black", lw=4, linestyle="-", label="effective"),
+            Line2D([0], [0], color="black", lw=4, linestyle=":", label="target"),
         ]
         fig.legend(
             handles=legend_handles,
@@ -645,7 +652,7 @@ class AlleePopulation:
         logp = -np.log(n) + k * (a1 * n + a2 * n ** 2 / 2 + a3 * n ** 3 / 3 + a4 * np.log(n)) - logZ
         return np.exp(logp)
 
-    def plot_distributions(self, bins=120, npdf=500, t0=None):
+    def plot_distributions(self, bins=100, npdf=500, t0=None, include_DME = True):
         """Stochastic histograms (bars) overlaid with the DME MaxEnt p(n) (lines).
         Each saved time gets one colour; the p(n) from that time's effective forces
         is drawn on top in the same colour. Colours are log-scaled in time via
@@ -675,19 +682,22 @@ class AlleePopulation:
             t = d["time"]
             c = color_for(t)
             ax.hist(np.asarray(d["populations"], float), bins=edges,
-                    density=True, color=c, alpha=0.3, edgecolor='gray')
-            rec = min(self.dme_history, key=lambda r: abs(r["time"] - t))  # DME forces at this time
-            ax.plot(n_grid, self._maxent_pdf(n_grid, rec["effective_forces"]),
-                    "-", color=c, lw=2.5, label=f"t = {t:.3g}")
+                    density=True, color=c, alpha=0.3, edgecolor='gray', label=f"t = {t:.3g}")
+            if include_DME:
+                rec = min(self.dme_history, key=lambda r: abs(r["time"] - t))  # DME forces at this time
+                ax.plot(n_grid, self._maxent_pdf(n_grid, rec["effective_forces"]),
+                        "-", color=c, lw=2.5)
 
-        ax.set(xlabel="n", ylabel="pdf", title="Comparison of distributions")
+        ax.set(xlabel="n", ylabel="pdf")
         ax.set_xlim(lo, hi)
+        ax.tick_params(axis='both', labelsize=10)
 
         # Place the legend outside the plot area to the right
         ax.legend(
             frameon=True,
             loc="center left",
-            bbox_to_anchor=(1.01, 0.5)  # Adjust the position as needed
+            bbox_to_anchor=(1.01, 0.5),
+            fontsize=10
         )
 
         # Adjust the layout to prevent clipping of the legend
@@ -1009,3 +1019,143 @@ class AlleePopulation:
         if not figs:
             raise ValueError("no (pair, time point) produced a drawable, valid field")
         return figs
+
+    #######################################################################
+    ###                    null-directions analysis                     ###
+    #######################################################################
+    @staticmethod
+    def map_directions_to_original_space(directions, scale):
+        directions_original = directions / scale[:, None]
+
+        norms = np.linalg.norm(directions_original, axis=0)
+        nonzero = norms > 0.0
+        directions_original[:, nonzero] /= norms[nonzero]
+
+        return directions_original
+
+    def _parts_from_history(self, effective_forces, target_forces, expectations):
+        """
+        Calculate DME update components using quantities stored in dme_history.
+
+        Unlike _dme_parts, this method does not recompute target_forces or
+        expectations. This makes it suitable for analysing the recorded history.
+        """
+        effective_forces = np.asarray(effective_forces, dtype=float)
+        target_forces = np.asarray(target_forces, dtype=float)
+
+        force_difference = target_forces - effective_forces
+
+        C_matrix = np.asarray(self.fillC(expectations), dtype=float)
+        B_matrix = np.asarray(self.fillB(expectations), dtype=float)
+
+        scale, left, singular_values, resolved, unresolved = self._split(C_matrix, self.rcond)
+
+        resolved_original = self.map_directions_to_original_space(
+            resolved,
+            scale
+        )
+
+        unresolved_original = self.map_directions_to_original_space(
+            unresolved,
+            scale
+        )
+
+        scaled_difference = (B_matrix @ force_difference) / scale
+
+        covariance_update = np.zeros(4)
+
+        rank = resolved.shape[1]
+
+        if rank > 0:
+            covariance_update = resolved @ ((left.T @ scaled_difference) / singular_values[:rank]) / scale
+        null_update = unresolved @ (unresolved.T @ (scale * force_difference)) / scale
+
+        rhs = covariance_update + self.null_rate * null_update
+
+        if singular_values.size > 0 and singular_values[0] > 0.0:
+            singular_value_ratios = (
+                    singular_values / singular_values[0]
+            )
+        else:
+            singular_value_ratios = np.zeros_like(singular_values)
+
+        return {
+            "scale": scale,
+            "covariance_update": covariance_update,
+            "null_update": null_update,
+            "rhs": rhs,
+            "force_difference": force_difference,
+            "singular_values": singular_values,
+            "singular_value_ratios": singular_value_ratios,
+            "rank": rank,
+            "resolved_directions": resolved_original,
+            "unresolved_directions": unresolved_original
+        }
+
+    def null_directions_analysis(self, t=1.0, nt=10):
+        """
+        Analyse resolved and unresolved directions at recorded history times.
+
+        `t` is elapsed time from the first entry in dme_history. Each requested
+        evaluation time must match a recorded history time.
+        """
+        history = sorted(self.dme_history, key=lambda entry: entry["time"])
+        history_times = np.asarray(
+            [entry["time"] for entry in history],
+            dtype=float,
+        )
+
+        evaluation_times = np.concatenate(([0.0], np.logspace(-3, np.log10(t), nt)))
+        history_origin = history_times[0]
+
+        analyses = []
+
+        for evaluation_time in evaluation_times:
+            recorded_time = history_origin + evaluation_time
+
+            # Match the requested time to a recorded history entry.
+            matches = np.flatnonzero(
+                np.isclose(
+                    history_times,
+                    recorded_time,
+                    rtol=1e-10,
+                    atol=1e-12,
+                )
+            )
+            if len(matches) != 1:
+                raise ValueError(
+                    f"Expected one history entry at time {recorded_time}, "
+                    f"found {len(matches)}."
+                )
+
+            entry = history[matches[0]]
+
+            # Use the recorded values; do not recompute forces or expectations.
+            result = self._parts_from_history(
+                effective_forces=entry["effective_forces"],
+                target_forces=entry["target_forces"],
+                expectations=entry["expectations"]
+            )
+
+            result["time"] = entry["time"]
+            result["elapsed_time"] = evaluation_time
+            result["effective_forces"] = np.asarray(
+                entry["effective_forces"], dtype=float
+            )
+            result["target_forces"] = np.asarray(
+                entry["target_forces"], dtype=float
+            )
+            result["resolved_update_norm"] = np.linalg.norm(
+                result["covariance_update"]
+            )
+            result["unresolved_update_norm"] = np.linalg.norm(
+                result["null_update"]
+            )
+            result["rhs_norm"] = np.linalg.norm(result["rhs"])
+
+            analyses.append(result)
+
+        return {
+            "times": evaluation_times,
+            "analyses": analyses
+        }
